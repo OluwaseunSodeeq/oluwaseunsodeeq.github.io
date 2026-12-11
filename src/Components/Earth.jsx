@@ -1,8 +1,6 @@
 import "../Ui/styles.css";
 import { FaGithub, FaCss3, FaReact } from "react-icons/fa";
 import { IoLogoJavascript } from "react-icons/io5";
-// import { TbBrandJavascript } from "react-icons/tb";
-// import { IoLogoJavascript } from "react-icons/io";
 import { TiHtml5 } from "react-icons/ti";
 import { SiTailwindcss } from "react-icons/si";
 const Earth = () => {
