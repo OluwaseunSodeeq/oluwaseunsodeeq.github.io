@@ -59,3 +59,4 @@ function Skill({ each, maxPercent, i }) {
 }
 
 export default Skill;
+// Updated!
