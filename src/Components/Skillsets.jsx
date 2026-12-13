@@ -17,3 +17,4 @@ export const skillsets = [
   { skill: "PROBLEM SOLVING" },
   { skill: "GREAT VERBAL AND WRITTEN COMMUNICATION" },
 ];
+// Updated!
