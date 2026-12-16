@@ -131,3 +131,4 @@ function AboutHeroSection() {
 }
 
 export default AboutHeroSection;
+// Updated!

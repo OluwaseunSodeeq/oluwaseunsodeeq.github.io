@@ -15,3 +15,4 @@ function CurrentNav({ to, onClick, location, children }) {
 }
 
 export default CurrentNav;
+// Updated!
